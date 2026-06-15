@@ -41,7 +41,7 @@ const navItems = [
   { label: "Contact Us", href: "#contact" },
 ];
 
-const parentCompanyEmail = "hello@matarc.com";
+const parentCompanyEmail = "contact@matarc.com";
 const companyEnquiries = ["Partnerships", "Press", "Investors", "Hiring", "General MatArc"];
 
 function ParticleField() {
@@ -330,13 +330,6 @@ function FooterSection() {
               ))}
             </div>
           </section>
-        </div>
-
-        <div className="mt-12 flex flex-wrap gap-6 border-t border-white/[0.08] pt-6 text-sm text-white/35">
-          <a className="hover:text-white/80" href="#">Privacy</a>
-          <a className="hover:text-white/80" href="#">Terms</a>
-          <a className="hover:text-white/80" href="#">Careers</a>
-          <span>© 2026</span>
         </div>
       </div>
     </footer>
