@@ -55,10 +55,11 @@ test("navbar only includes Products, About Us, and Contact Us links in that orde
   assert.doesNotMatch(appSource, />\s*Access\s*</);
 });
 
-test("contact section is for MatArc parent-company enquiries", () => {
+test("contact section is for MatArc enquiries", () => {
   assert.match(appSource, /const parentCompanyEmail = "contact@matarc\.com";/);
   assert.match(appSource, /const companyEnquiries = \["Partnerships", "Press", "Investors", "Hiring", "General MatArc"\];/);
-  assert.match(appSource, /Parent-company enquiries/);
+  assert.match(appSource, /For enquiries/);
+  assert.doesNotMatch(appSource, /Parent-company enquiries/);
   assert.match(appSource, /Product-specific support and sales stay with each product team\./);
   assert.match(appSource, /href=\{`mailto:\$\{parentCompanyEmail\}\?subject=MatArc%20company%20enquiry`\}/);
   assert.doesNotMatch(appSource, />\s*Privacy\s*</);

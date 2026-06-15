@@ -305,7 +305,7 @@ function FooterSection() {
           <section id="contact" className="scroll-mt-28">
             <p className="text-[12px] font-medium uppercase tracking-[0.32em] text-white/35">Contact Us</p>
             <h2 className="mt-4 max-w-2xl text-3xl font-medium leading-tight tracking-[-0.04em] text-white sm:text-5xl">
-              Parent-company enquiries
+              For enquiries
             </h2>
             <p className="mt-5 max-w-2xl text-[15px] leading-7 text-white/52">
               For partnerships, press, investors, hiring, and general MatArc conversations. Product-specific support and sales stay with each product team.
